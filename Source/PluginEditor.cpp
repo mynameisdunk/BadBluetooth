@@ -19,24 +19,7 @@ BadBluetoothProcessorEditor::BadBluetoothProcessorEditor (BadBluetoothProcessor&
     // editor's size to whatever you need it to be.
 
 // PARAMETERS
-/*
-    bypassedImage = juce::ImageCache::getFromMemory (BinaryData::PEDAL_BODY_BYPASSED_png, BinaryData::PEDAL_BODY_BYPASSED_pngSize);
 
-    pressedImage  = juce::ImageCache::getFromMemory (BinaryData::PEDAL_BODY_DOWN_png, BinaryData::PEDAL_BODY_DOWN_pngSize);
-
-    activeImage   = juce::ImageCache::getFromMemory (BinaryData::PEDAL_BODY_ACTIVE_png,  BinaryData::PEDAL_BODY_ACTIVE_pngSize);
-
-    auto knob1Strip = juce::ImageCache::getFromMemory (BinaryData::KNOB_LEFT_STRIP_png,BinaryData::KNOB_LEFT_STRIP_pngSize);
-
-    auto knob2Strip = juce::ImageCache::getFromMemory (BinaryData::KNOB_RIGHT_STRIP_png,BinaryData::KNOB_RIGHT_STRIP_pngSize);
-
-
-    bitPoolKnob.setFilmStrip (knob1Strip, 128);
-    bitPoolResolutionKnob.setFilmStrip (knob2Strip, 128);
-    addAndMakeVisible(bitPoolKnob);
-    addAndMakeVisible(bitPoolResolutionKnob);
-
-*/
     addAndMakeVisible(bitPoolKnob);
 //    addAndMakeVisible(sensitivityKnob);
     addAndMakeVisible(distanceKnob);
@@ -66,8 +49,11 @@ void BadBluetoothProcessorEditor::paint (juce::Graphics& g)
 // BACKGROUND COLOUR
     g.setColour(juce::Colours::aliceblue);
     g.fillRoundedRectangle(2, 2, 386, 140, 6);
+
     g.setColour(juce::Colours::royalblue);
     g.drawRoundedRectangle(2, 2, 386, 140, 6, 4);
+
+    
 /*
 // HEADER COLOUR
     g.setColour(juce::Colours::darkgrey);

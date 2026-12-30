@@ -1,0 +1,8 @@
+This folder is no longer used.
+
+The site switched from self-hosted mp3 clips to embedded YouTube videos
+(see GETTING-STARTED.md), so index.html doesn't reference anything in
+here anymore. This whole `audio` folder is safe to delete — I tried to
+remove it automatically but didn't have permission to delete files, so
+feel free to just drag it to the trash yourself whenever you get to it.
+It won't affect the page either way if you leave it.
